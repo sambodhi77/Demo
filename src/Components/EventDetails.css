@@ -1,0 +1,101 @@
+.cultural-container {
+  padding: 30px;
+  background: #f5f7fb;
+}
+
+.cultural-container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.cultural-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.cultural-card {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;       /* VERY IMPORTANT for image fit */
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  transition: transform 0.3s;
+}
+
+.cultural-card:hover {
+  transform: translateY(-5px);
+}
+
+.cultural-card img {
+  width: 100%;
+  height: auto;         
+  object-fit: cover;      
+  display: block;        
+}
+
+.cultural-card h3 {
+  margin: 15px;
+  font-size: 20px;
+}
+
+.cultural-card p {
+  margin: 0 15px 15px;
+  color: #555;
+  font-size: 14px;
+}
+
+
+
+
+
+
+
+.sports-container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(250px, 1fr));
+  gap: 25px;
+  padding: 40px;
+}
+
+.sport-card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.sport-card:hover {
+  transform: translateY(-8px);
+}
+
+.sport-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.sport-card h2 {
+  margin: 12px 0 6px;
+  color: #222;
+}
+
+.sport-card p {
+  font-size: 14px;
+  color: #555;
+}
+.sport-card button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.sport-card button:hover {
+  background-color: #0056b3;
+}

@@ -1,0 +1,270 @@
+.homepage {
+  font-family: "Segoe UI", sans-serif;
+  color: #222;
+}
+
+/* HERO */
+.hero {
+  height: 85vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hero-overlay {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #080808;
+  padding: 20px;
+}
+
+.hero-overlay h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero-overlay p {
+  font-size: 1.2rem;
+  max-width: 500px;
+}
+
+.hero-btn {
+  margin-top: 20px;
+  padding: 12px 28px;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.hero-btn:hover {
+  background: #1e40af;
+}
+
+/* UPCOMING EVENTS */
+.upcoming-section {
+  padding: 70px 8%;
+  background: #f8f9fa;
+  text-align: center;
+}
+
+.upcoming-section h2 {
+  font-size: 2.4rem;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.slider-wrapper {
+  overflow: hidden;
+  width: 100%;
+}
+
+.slider-track {
+  display: flex;
+  gap: 25px;
+  animation: slide 25s linear infinite;
+}
+
+.slide-card {
+  min-width: 260px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.slide-card:hover {
+  transform: translateY(-8px);
+}
+
+.slide-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.slide-card h3 {
+  margin: 15px 0 5px;
+  color: #4453f3;
+}
+
+.slide-card p {
+  padding-bottom: 15px;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+/* SLIDE ANIMATION */
+@keyframes slide {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.slider-wrapper:hover .slider-track {
+  animation-play-state: paused;
+}
+
+/* WHY SECTION */
+.why-section {
+  padding: 70px 8%;
+  background: #899dbc;
+  text-align: center;
+}
+
+.why-section h2 {
+  font-size: 2.4rem;
+  margin-bottom: 50px;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.why-card {
+  padding: 30px;
+  background: #f8f9fa;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* CATEGORY SECTION */
+.category-section {
+  padding: 60px 8%;
+  background: #fdfdfe;
+  text-align: center;
+}
+
+.category-section h2 {
+  font-size: 2.4rem;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.category-section p {
+  margin-bottom: 35px;
+  color: #666;
+  font-size: 1rem;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.category-card {
+  background: #ffffff;
+  color: #222;
+  font-weight: 600;
+  font-size: 1.25rem;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 22px 20px;
+  border-radius: 14px;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  position: relative;
+
+}
+
+/* HOVER EFFECT */
+.category-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px rgba(0,0,0,0.15);
+  border-left: 5px solid #4453f3;
+}
+
+.category-card {
+  cursor: pointer;
+}
+
+/* FLOATING ICON ANIMATION */
+.category-card::first-letter {
+  display: inline-block;
+  margin-right: 8px;
+  animation: floatIcon 3s ease-in-out infinite;
+}
+
+/* ICON FLOAT KEYFRAMES */
+@keyframes floatIcon {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0px); }
+}
+
+/* HOW IT WORKS */
+.steps-section {
+  padding: 70px 8%;
+  background: #f5f7fb;
+  text-align: center;
+}
+
+.steps-section h2 {
+  font-size: 2.3rem;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.step-card {
+  padding: 35px 25px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.step-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.15);
+}
+
+.step-card span {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #1a70f0;
+  color: #ffffff;   /* 🔥 important change */
+  font-size: 1.1rem;
+  font-weight: bold;
+
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  margin-bottom: 18px;
+}
+
+.step-card p {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+/* FOOTER */
+.footer {
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 16px;
+}

@@ -1,0 +1,148 @@
+/* ===================== */
+/* PAGE BACKGROUND */
+/* ===================== */
+
+.admin-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: #f2f7fe;
+  font-family: "Segoe UI", sans-serif;
+}
+
+
+
+.admin-title {
+  text-align: center;
+  color: #1a1a1a;
+  margin-bottom: 30px;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.admin-event-card {
+  background: #ffffff;
+  border: 1px solid #e3e8ef;
+  color: #1a1a1a;
+  padding: 20px 28px;
+  border-radius: 14px;
+  text-align: center;
+  min-width: 150px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.admin-event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 119, 255, 0.25);
+  border: 1px solid #0077ff;
+}
+
+.admin-event-card h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #1a1a1a;
+}
+
+.admin-event-card p {
+  margin-top: 8px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #1a1a1a;
+}
+
+/* ===================== */
+/* SEARCH BOX */
+/* ===================== */
+
+.search-box {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.search-box input {
+  padding: 10px 15px;
+  width: 320px;
+  border-radius: 25px;
+  border: 1px solid #d0d7e2;
+  outline: none;
+  background: #ffffff;
+  color: #1a1a1a;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.search-box input:focus {
+  border: 1px solid #0077ff;
+  box-shadow: 0 4px 15px rgba(0,119,255,0.2);
+}
+
+.search-box input::placeholder {
+  color: #888;
+}
+
+/* ===================== */
+/* TABLE DESIGN */
+/* ===================== */
+
+.table-wrapper {
+  overflow-x: auto;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #1a1a1a;
+}
+
+.admin-table thead {
+  background: #0077ff;
+  color: white;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.admin-table th {
+  font-weight: 500;
+}
+
+.admin-table tbody tr:hover {
+  background: #f0f6ff;
+}
+
+/* ===================== */
+/* DELETE BUTTON */
+/* ===================== */
+
+.delete-btn {
+  background: #ff4b2b;
+  border: none;
+  padding: 6px 12px;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.delete-btn:hover {
+  background: #e63b1f;
+  transform: scale(1.05);
+}
